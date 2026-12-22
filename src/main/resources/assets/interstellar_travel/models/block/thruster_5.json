@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "north": "interstellar_travel:blocks/thruster_t5_front",
+    "south": "interstellar_travel:blocks/thruster_t5_back",
+    "east": "interstellar_travel:blocks/thruster_t5_side",
+    "west": "interstellar_travel:blocks/thruster_t5_side",
+    "up": "interstellar_travel:blocks/thruster_t5_top",
+    "down": "interstellar_travel:blocks/thruster_t5_top",
+    "particle": "interstellar_travel:blocks/thruster_t5_side"
+  }
+}

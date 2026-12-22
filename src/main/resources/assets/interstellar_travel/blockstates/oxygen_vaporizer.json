@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "interstellar_travel:oxygen_vaporizer"
+    },
+    "facing=south": {
+      "model": "interstellar_travel:oxygen_vaporizer"
+    },
+    "facing=west": {
+      "model": "interstellar_travel:oxygen_vaporizer"
+    },
+    "facing=east": {
+      "model": "interstellar_travel:oxygen_vaporizer"
+    },
+    "facing=up": {
+      "model": "interstellar_travel:oxygen_vaporizer"
+    },
+    "facing=down": {
+      "model": "interstellar_travel:oxygen_vaporizer"
+    },
+    "": {
+      "model": "interstellar_travel:oxygen_vaporizer"
+    },
+    "normal": {
+      "model": "interstellar_travel:oxygen_vaporizer"
+    }
+  }
+}

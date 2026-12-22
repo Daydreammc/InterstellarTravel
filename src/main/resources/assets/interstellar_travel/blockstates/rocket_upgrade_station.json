@@ -1,0 +1,25 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "interstellar_travel:rocket_upgrade_station"
+    },
+    "facing=south": {
+      "model": "interstellar_travel:rocket_upgrade_station"
+    },
+    "facing=west": {
+      "model": "interstellar_travel:rocket_upgrade_station"
+    },
+    "facing=east": {
+      "model": "interstellar_travel:rocket_upgrade_station"
+    },
+    "facing=up": {
+      "model": "interstellar_travel:rocket_upgrade_station"
+    },
+    "facing=down": {
+      "model": "interstellar_travel:rocket_upgrade_station"
+    },
+    "": {
+      "model": "interstellar_travel:rocket_upgrade_station"
+    }
+  }
+}

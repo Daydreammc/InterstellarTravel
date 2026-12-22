@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "normal": {
+      "model": "interstellar_travel:space_station_core"
+    },
+    "": {
+      "model": "interstellar_travel:space_station_core"
+    }
+  }
+}

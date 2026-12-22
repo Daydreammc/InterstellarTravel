@@ -1,0 +1,6 @@
+{
+    "parent": "block/cube_all",
+    "textures": {
+        "all": "interstellar_travel:blocks/oxygen_vaporizer"
+    }
+}

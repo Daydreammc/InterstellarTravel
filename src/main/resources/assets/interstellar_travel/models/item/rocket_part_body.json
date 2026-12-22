@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "interstellar_travel:items/rocket_part_body",
+    "layer1": "interstellar_travel:items/rocket_shell_trim"
+  }
+}

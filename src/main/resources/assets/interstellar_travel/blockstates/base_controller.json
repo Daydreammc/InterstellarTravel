@@ -1,0 +1,25 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "interstellar_travel:base_controller"
+    },
+    "facing=south": {
+      "model": "interstellar_travel:base_controller"
+    },
+    "facing=west": {
+      "model": "interstellar_travel:base_controller"
+    },
+    "facing=east": {
+      "model": "interstellar_travel:base_controller"
+    },
+    "facing=up": {
+      "model": "interstellar_travel:base_controller"
+    },
+    "facing=down": {
+      "model": "interstellar_travel:base_controller"
+    },
+    "": {
+      "model": "interstellar_travel:base_controller"
+    }
+  }
+}

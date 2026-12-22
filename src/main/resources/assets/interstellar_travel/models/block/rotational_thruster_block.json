@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "north": "interstellar_travel:blocks/rotational_thruster_block",
+    "south": "interstellar_travel:blocks/custom_default",
+    "east": "interstellar_travel:blocks/custom_default",
+    "west": "interstellar_travel:blocks/custom_default",
+    "up": "interstellar_travel:blocks/custom_default",
+    "down": "interstellar_travel:blocks/custom_default",
+    "particle": "interstellar_travel:blocks/custom_default"
+  }
+}

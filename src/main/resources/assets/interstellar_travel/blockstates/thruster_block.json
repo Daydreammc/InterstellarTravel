@@ -1,0 +1,119 @@
+{
+  "variants": {
+    "facing=north,tier=0": {
+      "model": "interstellar_travel:thruster_1"
+    },
+    "facing=south,tier=0": {
+      "model": "interstellar_travel:thruster_1",
+      "y": 180
+    },
+    "facing=west,tier=0": {
+      "model": "interstellar_travel:thruster_1",
+      "y": 270
+    },
+    "facing=east,tier=0": {
+      "model": "interstellar_travel:thruster_1",
+      "y": 90
+    },
+    "facing=up,tier=0": {
+      "model": "interstellar_travel:thruster_1",
+      "x": 270
+    },
+    "facing=down,tier=0": {
+      "model": "interstellar_travel:thruster_1",
+      "x": 90
+    },
+    "facing=north,tier=1": {
+      "model": "interstellar_travel:thruster_2"
+    },
+    "facing=south,tier=1": {
+      "model": "interstellar_travel:thruster_2",
+      "y": 180
+    },
+    "facing=west,tier=1": {
+      "model": "interstellar_travel:thruster_2",
+      "y": 270
+    },
+    "facing=east,tier=1": {
+      "model": "interstellar_travel:thruster_2",
+      "y": 90
+    },
+    "facing=up,tier=1": {
+      "model": "interstellar_travel:thruster_2",
+      "x": 270
+    },
+    "facing=down,tier=1": {
+      "model": "interstellar_travel:thruster_2",
+      "x": 90
+    },
+    "facing=north,tier=2": {
+      "model": "interstellar_travel:thruster_3"
+    },
+    "facing=south,tier=2": {
+      "model": "interstellar_travel:thruster_3",
+      "y": 180
+    },
+    "facing=west,tier=2": {
+      "model": "interstellar_travel:thruster_3",
+      "y": 270
+    },
+    "facing=east,tier=2": {
+      "model": "interstellar_travel:thruster_3",
+      "y": 90
+    },
+    "facing=up,tier=2": {
+      "model": "interstellar_travel:thruster_3",
+      "x": 270
+    },
+    "facing=down,tier=2": {
+      "model": "interstellar_travel:thruster_3",
+      "x": 90
+    },
+    "facing=north,tier=3": {
+      "model": "interstellar_travel:thruster_4"
+    },
+    "facing=south,tier=3": {
+      "model": "interstellar_travel:thruster_4",
+      "y": 180
+    },
+    "facing=west,tier=3": {
+      "model": "interstellar_travel:thruster_4",
+      "y": 270
+    },
+    "facing=east,tier=3": {
+      "model": "interstellar_travel:thruster_4",
+      "y": 90
+    },
+    "facing=up,tier=3": {
+      "model": "interstellar_travel:thruster_4",
+      "x": 270
+    },
+    "facing=down,tier=3": {
+      "model": "interstellar_travel:thruster_4",
+      "x": 90
+    },
+    "facing=north,tier=4": {
+      "model": "interstellar_travel:thruster_5"
+    },
+    "facing=south,tier=4": {
+      "model": "interstellar_travel:thruster_5",
+      "y": 180
+    },
+    "facing=west,tier=4": {
+      "model": "interstellar_travel:thruster_5",
+      "y": 270
+    },
+    "facing=east,tier=4": {
+      "model": "interstellar_travel:thruster_5",
+      "y": 90
+    },
+    "facing=up,tier=4": {
+      "model": "interstellar_travel:thruster_5",
+      "x": 270
+    },
+    "facing=down,tier=4": {
+      "model": "interstellar_travel:thruster_5",
+      "x": 90
+    }
+  }
+}

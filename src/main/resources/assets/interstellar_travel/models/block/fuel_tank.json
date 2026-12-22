@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "interstellar_travel:blocks/rocket_assembler_cap",
+    "side": "interstellar_travel:blocks/rocket_assembler_side"
+  }
+}

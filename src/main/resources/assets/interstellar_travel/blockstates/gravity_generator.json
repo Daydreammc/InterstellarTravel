@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "interstellar_travel:gravity_generator"
+    },
+    "facing=south": {
+      "model": "interstellar_travel:gravity_generator"
+    },
+    "facing=west": {
+      "model": "interstellar_travel:gravity_generator"
+    },
+    "facing=east": {
+      "model": "interstellar_travel:gravity_generator"
+    },
+    "facing=up": {
+      "model": "interstellar_travel:gravity_generator"
+    },
+    "facing=down": {
+      "model": "interstellar_travel:gravity_generator"
+    },
+    "": {
+      "model": "interstellar_travel:gravity_generator"
+    },
+    "normal": {
+      "model": "interstellar_travel:gravity_generator"
+    }
+  }
+}

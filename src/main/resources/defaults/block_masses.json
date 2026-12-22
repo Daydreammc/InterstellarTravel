@@ -1,0 +1,397 @@
+{
+  "entries": [
+    {
+      "block": "minecraft:air",
+      "massKg": 0
+    },
+    {
+      "block": "minecraft:water",
+      "massKg": 0
+    },
+    {
+      "block": "minecraft:flowing_water",
+      "massKg": 0
+    },
+    {
+      "block": "minecraft:lava",
+      "massKg": 0
+    },
+    {
+      "block": "minecraft:flowing_lava",
+      "massKg": 0
+    },
+    {
+      "block": "minecraft:fire",
+      "massKg": 0
+    },
+    {
+      "block": "minecraft:iron_block",
+      "massKg": 7874.0
+    },
+    {
+      "block": "minecraft:gold_block",
+      "massKg": 19300.0
+    },
+    {
+      "block": "minecraft:diamond_block",
+      "massKg": 3510.0
+    },
+    {
+      "block": "minecraft:emerald_block",
+      "massKg": 2760.0
+    },
+    {
+      "block": "minecraft:lapis_block",
+      "massKg": 2800.0
+    },
+    {
+      "block": "minecraft:redstone_block",
+      "massKg": 5300.0
+    },
+    {
+      "block": "minecraft:coal_block",
+      "massKg": 1350.0
+    },
+    {
+      "block": "minecraft:quartz_block",
+      "massKg": 2650.0
+    },
+    {
+      "block": "minecraft:stone",
+      "massKg": 2600.0
+    },
+    {
+      "block": "minecraft:cobblestone",
+      "massKg": 2400.0
+    },
+    {
+      "block": "minecraft:mossy_cobblestone",
+      "massKg": 2400.0
+    },
+    {
+      "block": "minecraft:stonebrick",
+      "massKg": 2600.0
+    },
+    {
+      "block": "minecraft:sandstone",
+      "massKg": 2300.0
+    },
+    {
+      "block": "minecraft:red_sandstone",
+      "massKg": 2300.0
+    },
+    {
+      "block": "minecraft:sand",
+      "massKg": 1600.0
+    },
+    {
+      "block": "minecraft:gravel",
+      "massKg": 1800.0
+    },
+    {
+      "block": "minecraft:dirt",
+      "massKg": 1300.0
+    },
+    {
+      "block": "minecraft:grass",
+      "massKg": 1300.0
+    },
+    {
+      "block": "minecraft:clay",
+      "massKg": 1900.0
+    },
+    {
+      "block": "minecraft:brick_block",
+      "massKg": 2000.0
+    },
+    {
+      "block": "minecraft:hardened_clay",
+      "massKg": 1800.0
+    },
+    {
+      "block": "minecraft:stained_hardened_clay",
+      "massKg": 1800.0
+    },
+    {
+      "block": "minecraft:netherrack",
+      "massKg": 1200.0
+    },
+    {
+      "block": "minecraft:obsidian",
+      "massKg": 2600.0
+    },
+    {
+      "block": "minecraft:end_stone",
+      "massKg": 2900.0
+    },
+    {
+      "block": "minecraft:soul_sand",
+      "massKg": 1500.0
+    },
+    {
+      "block": "minecraft:mycelium",
+      "massKg": 1300.0
+    },
+    {
+      "block": "minecraft:snow",
+      "massKg": 400.0
+    },
+    {
+      "block": "minecraft:snow_layer",
+      "massKg": 100.0
+    },
+    {
+      "block": "minecraft:ice",
+      "massKg": 917.0
+    },
+    {
+      "block": "minecraft:packed_ice",
+      "massKg": 917.0
+    },
+    {
+      "block": "minecraft:log",
+      "massKg": 700.0
+    },
+    {
+      "block": "minecraft:log2",
+      "massKg": 700.0
+    },
+    {
+      "block": "minecraft:planks",
+      "massKg": 600.0
+    },
+    {
+      "block": "minecraft:wooden_slab",
+      "massKg": 300.0
+    },
+    {
+      "block": "minecraft:leaves",
+      "massKg": 100.0
+    },
+    {
+      "block": "minecraft:leaves2",
+      "massKg": 100.0
+    },
+    {
+      "block": "minecraft:hay_block",
+      "massKg": 250.0
+    },
+    {
+      "block": "minecraft:sponge",
+      "massKg": 100.0
+    },
+    {
+      "block": "minecraft:wool",
+      "massKg": 50.0
+    },
+    {
+      "block": "minecraft:carpet",
+      "massKg": 20.0
+    },
+    {
+      "block": "minecraft:bookshelf",
+      "massKg": 500.0
+    },
+    {
+      "block": "minecraft:crafting_table",
+      "massKg": 600.0
+    },
+    {
+      "block": "minecraft:glass",
+      "massKg": 2500.0
+    },
+    {
+      "block": "minecraft:stained_glass",
+      "massKg": 2500.0
+    },
+    {
+      "block": "minecraft:glass_pane",
+      "massKg": 300.0
+    },
+    {
+      "block": "minecraft:stained_glass_pane",
+      "massKg": 300.0
+    },
+    {
+      "block": "minecraft:glowstone",
+      "massKg": 1200.0
+    },
+    {
+      "block": "minecraft:sea_lantern",
+      "massKg": 2400.0
+    },
+    {
+      "block": "interstellar_travel:controller_block",
+      "massKg": 5200.0
+    },
+    {
+      "block": "interstellar_travel:thruster_block",
+      "massKg": 6400.0
+    },
+    {
+      "block": "interstellar_travel:rotational_thruster_block",
+      "massKg": 4200.0
+    },
+    {
+      "block": "interstellar_travel:hall_thruster_block",
+      "massKg": 5800.0
+    },
+    {
+      "block": "interstellar_travel:gravity_generator",
+      "massKg": 12000.0
+    },
+    {
+      "block": "interstellar_travel:base_controller",
+      "massKg": 5200.0
+    },
+    {
+      "block": "interstellar_travel:rocket_parts_assembler",
+      "massKg": 4600.0
+    },
+    {
+      "block": "interstellar_travel:rocket_assembler",
+      "massKg": 6200.0,
+      "wholeStructure": true
+    },
+    {
+      "block": "interstellar_travel:oxygen_liquefier",
+      "massKg": 5400.0
+    },
+    {
+      "block": "interstellar_travel:oxygen_vaporizer",
+      "massKg": 5400.0
+    },
+    {
+      "block": "interstellar_travel:space_station_core",
+      "massKg": 24000.0
+    },
+    {
+      "block": "interstellar_travel:rocket_upgrade_station",
+      "massKg": 5600.0
+    },
+    {
+      "ore": "blockIron",
+      "massKg": 7874.0
+    },
+    {
+      "ore": "blockSteel",
+      "massKg": 7850.0
+    },
+    {
+      "ore": "blockStainlessSteel",
+      "massKg": 8000.0
+    },
+    {
+      "ore": "blockTitanium",
+      "massKg": 4507.0
+    },
+    {
+      "ore": "blockAluminium",
+      "massKg": 2700.0
+    },
+    {
+      "ore": "blockAluminum",
+      "massKg": 2700.0
+    },
+    {
+      "ore": "blockCopper",
+      "massKg": 8960.0
+    },
+    {
+      "ore": "blockTin",
+      "massKg": 7310.0
+    },
+    {
+      "ore": "blockLead",
+      "massKg": 11340.0
+    },
+    {
+      "ore": "blockNickel",
+      "massKg": 8908.0
+    },
+    {
+      "ore": "blockSilver",
+      "massKg": 10490.0
+    },
+    {
+      "ore": "blockBronze",
+      "massKg": 8800.0
+    },
+    {
+      "ore": "blockBrass",
+      "massKg": 8500.0
+    },
+    {
+      "ore": "blockGold",
+      "massKg": 19300.0
+    },
+    {
+      "ore": "blockDiamond",
+      "massKg": 3510.0
+    },
+    {
+      "ore": "blockEmerald",
+      "massKg": 2760.0
+    },
+    {
+      "ore": "blockLapis",
+      "massKg": 2800.0
+    },
+    {
+      "ore": "blockRedstone",
+      "massKg": 5300.0
+    },
+    {
+      "ore": "blockCoal",
+      "massKg": 1350.0
+    },
+    {
+      "ore": "blockQuartz",
+      "massKg": 2650.0
+    },
+    {
+      "ore": "blockGlass",
+      "massKg": 2500.0
+    },
+    {
+      "ore": "blockStone",
+      "massKg": 2600.0
+    },
+    {
+      "ore": "stone",
+      "massKg": 2600.0
+    },
+    {
+      "ore": "cobblestone",
+      "massKg": 2400.0
+    },
+    {
+      "ore": "sand",
+      "massKg": 1600.0
+    },
+    {
+      "ore": "gravel",
+      "massKg": 1800.0
+    },
+    {
+      "ore": "dirt",
+      "massKg": 1300.0
+    },
+    {
+      "ore": "logWood",
+      "massKg": 700.0
+    },
+    {
+      "ore": "plankWood",
+      "massKg": 600.0
+    },
+    {
+      "ore": "treeLeaves",
+      "massKg": 100.0
+    },
+    {
+      "ore": "blockWool",
+      "massKg": 50.0
+    }
+  ]
+}

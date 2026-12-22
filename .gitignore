@@ -1,0 +1,33 @@
+# 构建产物
+build/
+out/
+libs/*.jar
+!libs/README.md
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+nbproject/
+
+# Gradle
+.gradle/
+gradlew
+gradlew.bat
+
+# 运行时
+run/
+logs/
+config/
+crash-reports/
+saves/
+
+# 系统
+.DS_Store
+Thumbs.db
+*.log

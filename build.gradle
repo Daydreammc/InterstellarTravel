@@ -1,0 +1,42 @@
+plugins {
+    id 'java'
+    id 'xyz.wagyourtail.unimined' version '1.4.36-kappa'
+}
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+version='0.3.4'
+group='com.interstellartravel'
+base { archivesName='interstellar_travel' }
+unimined.minecraft {
+ version '1.12.2'
+ mappings { mcp('stable','39-1.12') }
+ cleanroom { loader '0.6.13-alpha' }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding='UTF-8' }
+
+repositories {
+    maven {
+        name = 'Modrinth'
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup 'maven.modrinth' }
+    }
+    maven {
+        name = 'Cleanroom Maven'
+        url = 'https://maven.cleanroommc.com'
+        content { includeGroup 'com.cleanroommc' }
+    }
+}
+
+dependencies {
+    def localGalacticraft = file('libs/galacticraft-1.12.2.jar')
+    if (localGalacticraft.exists()) {
+        modImplementation(files(localGalacticraft))
+    } else {
+        modImplementation('maven.modrinth:galacticraft-legacy:4.0.6') { transitive = false }
+    }
+    def localModularUI = file('libs/modularui-3.3.0.jar')
+    if (localModularUI.exists()) {
+        modImplementation(files(localModularUI))
+    } else {
+        modImplementation('com.cleanroommc:modularui:3.3.0') { transitive = false }
+    }
+}

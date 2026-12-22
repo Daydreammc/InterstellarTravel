@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "package": "com.interstellartravel.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "GravityHooksMixin",
+    "StationEntityMixin",
+    "StationFallMixin",
+    "RocketSelectionMixin",
+    "PlanetTerrainMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "OrbitSkyMixin",
+    "StationFreefallMixin",
+    "StationPlayerMixin"
+  ]
+}

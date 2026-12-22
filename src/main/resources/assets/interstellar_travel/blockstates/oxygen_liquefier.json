@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "interstellar_travel:oxygen_liquefier"
+    },
+    "facing=south": {
+      "model": "interstellar_travel:oxygen_liquefier"
+    },
+    "facing=west": {
+      "model": "interstellar_travel:oxygen_liquefier"
+    },
+    "facing=east": {
+      "model": "interstellar_travel:oxygen_liquefier"
+    },
+    "facing=up": {
+      "model": "interstellar_travel:oxygen_liquefier"
+    },
+    "facing=down": {
+      "model": "interstellar_travel:oxygen_liquefier"
+    },
+    "": {
+      "model": "interstellar_travel:oxygen_liquefier"
+    },
+    "normal": {
+      "model": "interstellar_travel:oxygen_liquefier"
+    }
+  }
+}

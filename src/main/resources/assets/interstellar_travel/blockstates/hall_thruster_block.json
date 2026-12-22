@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "interstellar_travel:hall_thruster_block",
+      "x": 0,
+      "y": 0
+    },
+    "facing=east": {
+      "model": "interstellar_travel:hall_thruster_block",
+      "x": 0,
+      "y": 90
+    },
+    "facing=south": {
+      "model": "interstellar_travel:hall_thruster_block",
+      "x": 0,
+      "y": 180
+    },
+    "facing=west": {
+      "model": "interstellar_travel:hall_thruster_block",
+      "x": 0,
+      "y": 270
+    },
+    "facing=up": {
+      "model": "interstellar_travel:hall_thruster_block",
+      "x": 270,
+      "y": 0
+    },
+    "facing=down": {
+      "model": "interstellar_travel:hall_thruster_block",
+      "x": 90,
+      "y": 0
+    }
+  }
+}

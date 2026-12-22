@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "normal": {
+      "model": "interstellar_travel:custom_default"
+    },
+    "": {
+      "model": "interstellar_travel:custom_default"
+    },
+    "custom_default": {
+      "model": "interstellar_travel:custom_default"
+    },
+    "controller_block": {
+      "model": "interstellar_travel:controller_block"
+    },
+    "thruster_block": {
+      "model": "interstellar_travel:thruster_block"
+    },
+    "space_station_core": {
+      "model": "interstellar_travel:space_station_core"
+    }
+  }
+}
